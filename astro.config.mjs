@@ -7,5 +7,5 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
-  site: 'https://jpegpython.github.io',
+  site: 'https://joao-souza.dev',
 });
