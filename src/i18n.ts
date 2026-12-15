@@ -27,7 +27,7 @@ export function getLang(url: URL): Lang {
   );
 }
 
-/** Home URL for a language, e.g. "/portfolio-cv/pt/". */
+/** Home URL for a language, e.g. "/pt/". */
 export const homeUrl = (lang: Lang) => withBase(languages[lang].path);
 
 // ---------------------------------------------------------------------------
