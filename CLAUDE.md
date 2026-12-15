@@ -44,7 +44,7 @@ The project follows a component-based architecture with all customization centra
 3. **Component Independence**: Each section is a self-contained component that reads from the config
 4. **Accent Color System**: Single `accentColor` in config is set as `--accent` on `<html>` and exposed as the Tailwind colors `brand` (backgrounds) and `brand-ink` (text, auto-lightened in dark mode)
 5. **Dark Mode**: Class-based (`.dark` on `<html>`), follows the system by default, toggle persisted in `localStorage`
-6. **Base Path**: The site deploys at the root of `https://jpegpython.github.io` (repo `JpegPython.github.io`, no `base` set) — still build links to `public/` files with `withBase()` from `src/utils.ts` so a future base path keeps working
+6. **Base Path**: The site deploys at the root of the custom domain `https://joao-souza.dev` (GitHub Pages; domain set in Settings → Pages, DNS at Hostinger; no `base` set) — still build links to `public/` files with `withBase()` from `src/utils.ts` so a future base path keeps working
 
 ## Important Implementation Details
 
