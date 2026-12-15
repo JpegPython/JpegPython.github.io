@@ -68,7 +68,7 @@ const en = {
     title: "Engineering software around data and AI.",
     openTo: "Open to full-time roles in",
     openToAreas: "Software, Data, ML & AI",
-    facts: { basedIn: "Based in", currently: "Currently", studying: "Studying", speaks: "Speaks" },
+    facts: { basedIn: "Based in", currently: "Currently", education: "Education", speaks: "Speaks" },
     stats: {
       years: "Years of professional experience",
       companies: "Companies",
@@ -163,7 +163,7 @@ const pt: UI = {
     title: "Construindo software com dados e IA.",
     openTo: "Aberto a vagas full-time em",
     openToAreas: "Software, Dados, ML e IA",
-    facts: { basedIn: "Moro em", currently: "Atualmente", studying: "Estudo", speaks: "Idiomas" },
+    facts: { basedIn: "Moro em", currently: "Atualmente", education: "Formação", speaks: "Idiomas" },
     stats: {
       years: "Anos de experiência profissional",
       companies: "Empresas",

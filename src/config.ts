@@ -151,12 +151,12 @@ const config: Localizable<SiteConfig> = {
 
   aboutMe: {
     en: [
-      "I'm a final-year Computer Science student at UFF and a Software Engineer working across full-stack development, data analytics, machine learning and AI-powered automation.",
+      "I'm a Software Engineer with a B.Sc. in Computer Science from UFF, working across full-stack development, data analytics, machine learning and AI-powered automation.",
       "Today I build end-to-end platforms with Python, Django and React — integrating REST APIs, modelling relational databases and shipping LLM-based document analysis that turns messy financial, legal and property documents into structured, validated data.",
       "My background spans deep learning and computer vision research, data pipelines for telecom operations at Nokia, and business-process automation. I enjoy translating complex requirements into scalable, well-engineered products — and I'm looking for full-time opportunities in Software Engineering, Data, Machine Learning or AI.",
     ],
     pt: [
-      "Sou estudante do último ano de Ciência da Computação na UFF e Engenheiro de Software, atuando com desenvolvimento full-stack, análise de dados, machine learning e automação com IA.",
+      "Sou Engenheiro de Software, bacharel em Ciência da Computação pela UFF, atuando com desenvolvimento full-stack, análise de dados, machine learning e automação com IA.",
       "Hoje desenvolvo plataformas de ponta a ponta com Python, Django e React — integrando APIs REST, modelando bancos de dados relacionais e entregando análise de documentos com LLMs, que transforma documentos financeiros, jurídicos e imobiliários em dados estruturados e validados.",
       "Minha trajetória passa por pesquisa em deep learning e visão computacional, pipelines de dados para operações de telecom na Nokia e automação de processos de negócio. Gosto de traduzir requisitos complexos em produtos escaláveis e bem construídos — e busco oportunidades full-time em Engenharia de Software, Dados, Machine Learning ou IA.",
     ],
@@ -417,7 +417,7 @@ const config: Localizable<SiteConfig> = {
     {
       school: { en: "Fluminense Federal University (UFF)", pt: "Universidade Federal Fluminense (UFF)" },
       degree: { en: "B.Sc. in Computer Science", pt: "Bacharelado em Ciência da Computação" },
-      dateRange: { en: "Final year", pt: "Último ano" },
+      dateRange: { en: "Graduated 2026", pt: "Concluído em 2026" },
       location: { en: "Niterói, RJ, Brazil", pt: "Niterói, RJ, Brasil" },
       achievements: {
         en: [
