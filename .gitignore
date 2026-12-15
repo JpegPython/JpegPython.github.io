@@ -3,6 +3,12 @@ dist/
 # generated types
 .astro/
 
+# LaTeX build files (the published PDF lives in public/)
+resume/*.aux
+resume/*.log
+resume/*.out
+resume/*.pdf
+
 # dependencies
 node_modules/
 

@@ -19,6 +19,7 @@ This is a modern, minimalist portfolio template built with Astro and Tailwind CS
 npm run dev       # Start development server
 npm run build     # Build for production
 npm run preview   # Preview production build
+npm run resume    # Rebuild the résumé PDF from resume/resume.tex (needs pdflatex) into public/
 ```
 
 ## Architecture
@@ -33,6 +34,7 @@ The project follows a component-based architecture with all customization centra
 - **Sections** (`src/sections.ts`): Section order; `getSections(lang)` drives nav, footer and the `01.`, `02.` numbering
 - **Icons** (`src/icons.ts`): Inlined Tabler icon paths, rendered by `Icon.astro`
 - **Assets** (`src/assets/`): Photos imported by the config and optimized by `astro:assets`; `public/` holds the résumé PDF, OG image and favicons
+- **Résumé** (`resume/resume.tex`): LaTeX source of the PDF in `public/`; keep its content in sync with `src/config.ts` and rebuild with `npm run resume`
 
 ### Key Architectural Decisions
 

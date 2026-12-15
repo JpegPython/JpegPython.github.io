@@ -1,0 +1,210 @@
+% Résumé — João Pedro Mateus Souza
+% Build: cd resume && pdflatex -interaction=nonstopmode resume.tex
+% Output is copied to public/Joao_Pedro_Mateus_Souza_Resume.pdf (linked from the site).
+% Single column, real text, no tables or images, so ATS parsers read it in order.
+
+\documentclass[10pt,a4paper]{article}
+
+% ---------- Page & fonts ----------
+\usepackage[a4paper,top=1.4cm,bottom=1.4cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1D4ED8}
+\definecolor{muted}{HTML}{52525B}
+\definecolor{rule}{HTML}{D4D4D8}
+
+\hypersetup{
+  pdftitle={João Pedro Mateus Souza — Résumé},
+  pdfauthor={João Pedro Mateus Souza},
+  pdfsubject={Software Engineer · Data \& AI · Machine Learning},
+  pdfkeywords={Software Engineer, Python, Django, React, Data, Machine Learning, LLM, AI}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.08}
+\raggedright
+
+% ---------- Section style ----------
+\titleformat{\section}
+  {\color{accent}\normalsize\bfseries}
+  {}{0pt}{\MakeUppercase}
+  [{\color{rule}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{11pt}{6pt}
+
+\setlist[itemize]{
+  leftmargin=1.1em, labelsep=0.5em, itemsep=1.6pt, topsep=3pt, parsep=0pt, partopsep=0pt,
+  label={\color{accent}\textbullet}
+}
+
+% ---------- Helpers ----------
+% \entry{Title}{Organization}{Dates}{Location}
+\newcommand{\entry}[4]{%
+  \par\needspace{4\baselineskip}%
+  {\bfseries #1}\ifx\relax#2\relax\else\ \textcolor{muted}{|}\ {\color{accent}#2}\fi
+  \hfill{\small\color{muted}#3}\par
+  \ifx\relax#4\relax\else{\small\color{muted}#4}\par\fi
+}
+% \stack{Python · Django · ...}
+\newcommand{\stack}[1]{{\small\itshape\color{muted}#1}\par}
+% Inline separator: even spacing, and a line may break after it but never before it
+\newcommand{\sep}{\unskip\nobreak\hspace{0.5em}\textcolor{muted}{\textperiodcentered}\hspace{0.5em}\ignorespaces}
+\newcommand{\skillrow}[2]{{\bfseries #1:}\ #2\par\vspace{2pt}}
+
+% Keep an entry's heading with its first lines (minimal \needspace, no extra package)
+\makeatletter
+\newcommand{\needspace}[1]{\begingroup\setlength{\dimen@}{#1}%
+  \vskip\z@\@plus\dimen@\penalty -100\vskip\z@\@plus -\dimen@\endgroup}
+\makeatother
+
+\begin{document}
+
+% ---------- Header ----------
+{\fontsize{22}{26}\selectfont\bfseries João Pedro Mateus Souza}\par
+\vspace{3pt}
+{\large\color{accent}Software Engineer \sep Data \& AI \sep Machine Learning}\par
+\vspace{5pt}
+{\small\color{muted}
+Niterói, RJ, Brazil \sep Open to relocation and remote opportunities\par
+\href{mailto:jpegmateussouza@gmail.com}{jpegmateussouza@gmail.com}
+\sep \href{https://linkedin.com/in/jpmsouza}{linkedin.com/in/jpmsouza}
+\sep \href{https://github.com/JpegPython}{github.com/JpegPython}
+\sep \href{https://jpegpython.github.io/portfolio-cv/}{jpegpython.github.io/portfolio-cv}\par}
+
+% ---------- Summary ----------
+\section{Professional Summary}
+Software Engineer with a \textbf{B.Sc.\ in Computer Science} from Fluminense Federal University (UFF) and
+professional experience in full-stack development, data analytics, machine learning, AI-powered automation
+and software engineering. Experienced in building end-to-end platforms with \textbf{Python, Django and React},
+integrating \textbf{REST APIs}, modeling relational databases and implementing \textbf{LLM-based document
+analysis solutions}. Strong background in deep learning, computer vision, data pipelines and business-process
+automation, with the ability to translate complex requirements into scalable technical products. Seeking
+full-time opportunities in \textbf{Software Engineering, Data, Machine Learning or AI}.
+
+% ---------- Skills ----------
+\section{Core Skills}
+\skillrow{Data \& AI}{Machine Learning \sep Deep Learning \sep Computer Vision \sep Semantic Segmentation \sep
+  Large Language Models (LLMs) \sep AI Agents \sep Data Analytics \sep KPI Design \sep Data Cleaning \& Augmentation
+  \sep Data Scraping \sep Data Normalization \sep Model Evaluation}
+\skillrow{Programming \& Tools}{Python \sep SQL \sep Bash \sep Django \sep Flask \sep React \sep REST APIs \sep
+  Docker \sep Git \sep Linux \sep OpenStack \sep Automated Testing}
+\skillrow{Cloud \& Infrastructure}{AWS \sep Azure \sep Google Cloud \sep Virtual Machines \sep Containerization}
+\skillrow{Databases}{PostgreSQL \sep MySQL \sep SQLite \sep ClickHouse}
+\skillrow{Methodologies}{Agile (Scrum, Kanban) \sep Lean Six Sigma}
+
+% ---------- Experience ----------
+\section{Professional Experience}
+
+\entry{Full-Stack Developer}{Elevential Digital Solutions}{2026 -- Present}{}
+\begin{itemize}
+  \item Develop end-to-end web platforms using \textbf{Python, Django, React, relational databases and REST APIs}
+        for clients across different business domains.
+  \item Design and implement \textbf{real estate credit origination platforms}, supporting workflows from application
+        intake and document processing to credit analysis and operational management.
+  \item Implement \textbf{LLM-based document analysis solutions} to extract, classify, validate and interpret
+        information from financial, legal and property-related documents.
+  \item Integrate external APIs from \textbf{notary and property registry services}, automating document retrieval,
+        validation and real estate transaction workflows.
+  \item Model business processes, data structures and system components to support the scalability,
+        maintainability and evolution of credit products.
+  \item Orchestrate \textbf{AI agents and LLM-assisted development workflows} to support software engineering,
+        process automation and solution delivery.
+  \item Develop an \textbf{academic conference management platform}, from product discovery, requirements and system
+        architecture to implementation, testing and deployment, working directly with stakeholders.
+\end{itemize}
+
+\vspace{5pt}
+\entry{Automation \& Data Analytics Intern}{Nokia Corporation}{2024 -- 2026}{}
+\begin{itemize}
+  \item Designed and delivered \textbf{end-to-end automation and data analytics solutions} supporting strategic
+        decision-making across telecom operations.
+  \item Developed \textbf{interactive dashboards} and analytical tools to monitor operational KPIs and performance
+        indicators.
+  \item Built and maintained \textbf{data pipelines}, including data scraping, cleaning, transformation and visualization.
+  \item Developed \textbf{web-based analytics platforms} with Python (Flask), SQL and REST APIs, and modeled and optimized
+        relational databases for analytics and governance requirements.
+  \item Implemented containerized solutions with \textbf{Docker}, deployed on \textbf{OpenStack} virtualized environments.
+  \item Contributed to automation and monitoring solutions for \textbf{telecommunications infrastructure across Canada}.
+\end{itemize}
+
+\vspace{5pt}
+\entry{Technical Consultant \& Developer}{Acceta Especialistas}{2023 -- 2024}{}
+\begin{itemize}
+  \item Co-developed the company's first \textbf{internal project management and documentation platform} using
+        \textbf{Django and MySQL}.
+  \item Authored and automated \textbf{technical project descriptions and R\&D reports}, improving productivity and
+        consistency.
+  \item Leveraged \textbf{Large Language Models (LLMs)} to support structured technical writing and ideation.
+  \item Worked in an R\&D and innovation consultancy, joining client meetings and translating business requirements
+        into technical solutions.
+\end{itemize}
+
+% ---------- Projects ----------
+\section{Projects}
+
+\entry{NFC-e API --- Domestic Purchase Data Management and Analytics}{}{}{}
+\stack{Python \sep REST APIs \sep Relational Databases \sep Docker \sep Data Normalization \sep Automated Testing}
+\begin{itemize}
+  \item Developed an API for extracting, organizing and analyzing household purchase data from Brazilian electronic
+        consumer invoices (\textbf{NFC-e}), integrated with \textbf{SEFAZ} services.
+  \item Serialized request processing with configurable intervals and targeted retry policies for HTTP 429, server
+        errors, network failures, unavailable invoices and CAPTCHA-protected pages.
+  \item Assisted workflow that accepts invoice HTML retrieved through a browser or WebView when CAPTCHA resolution is
+        required.
+  \item Conservative product-normalization model that preserves original descriptions and links items to canonical
+        records (category, brand, unit, reference quantity).
+  \item Idempotent command-line routines for dry-run simulation and incremental normalization, covered by
+        automated tests with Python's unittest.
+\end{itemize}
+
+\vspace{5pt}
+\entry{Semantic Image Segmentation with Convolutional Neural Networks}{}{}{}
+\stack{Python \sep Deep Learning \sep Computer Vision \sep CNNs \sep Data Augmentation \sep Model Evaluation}
+\begin{itemize}
+  \item Designed and trained \textbf{Convolutional Neural Networks} for semantic image segmentation and pixel-level
+        classification.
+  \item Built preprocessing and data-augmentation workflows to prepare image datasets for training and experimentation.
+  \item Evaluated segmentation performance through structured experiments, investigating the influence of model
+        architecture, preprocessing and training configuration.
+\end{itemize}
+
+% ---------- Education ----------
+\section{Education}
+\entry{Bachelor of Science in Computer Science}{Fluminense Federal University (UFF)}{Graduated 2026}{Niterói, RJ, Brazil}
+
+% ---------- Academic ----------
+\section{Academic Experience}
+\entry{Scientific Initiation --- Computer Vision}{UFF}{}{}
+\begin{itemize}
+  \item Research in \textbf{Deep Learning and Computer Vision}, focused on \textbf{semantic image segmentation}.
+  \item Designed and trained CNNs for pixel-level classification, with hands-on data preprocessing, model evaluation and
+        experimentation workflows.
+\end{itemize}
+
+\vspace{4pt}
+\entry{PET-Telecom --- Tutorial Education Program}{UFF}{}{}
+\begin{itemize}
+  \item Developed projects using Octave/MATLAB and co-authored an \textbf{educational article on Number Systems}.
+\end{itemize}
+
+% ---------- Certifications & Languages ----------
+\section{Certifications \& Courses}
+{\small\color{muted}LinkedIn Learning}\par\vspace{2pt}
+Data Science Foundations: Fundamentals \sep Artificial Intelligence Foundations: Thinking Machines \sep
+AI Foundations: Machine Learning \& Deep Learning \sep Introduction to Artificial Intelligence \sep
+Learning Docker \sep Process Improvement Foundations \sep Developing Business Acumen \sep
+Leading with a Growth Mindset\par
+
+\section{Languages}
+\textbf{Portuguese} -- Native \sep \textbf{English} -- Advanced \sep \textbf{French} -- Beginner\par
+
+\end{document}
