@@ -8,5 +8,4 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   site: 'https://jpegpython.github.io',
-  base: '/portfolio-cv/',
 });
