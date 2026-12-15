@@ -140,8 +140,11 @@ const config: Localizable<SiteConfig> = {
   profileImage,
   aboutImage,
   // Files in /public are resolved against the site base automatically.
-  // Add a Portuguese PDF later with { en: "...", pt: "..." }.
-  resume: "Joao_Pedro_Mateus_Souza_Resume.pdf",
+  // Built from resume/*.tex with `npm run resume`.
+  resume: {
+    en: "Joao_Pedro_Mateus_Souza_Resume.pdf",
+    pt: "Joao_Pedro_Mateus_Souza_Curriculo.pdf",
+  },
 
   social: {
     email: "jpegmateussouza@gmail.com",
