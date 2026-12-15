@@ -19,7 +19,7 @@ This is a modern, minimalist portfolio template built with Astro and Tailwind CS
 npm run dev       # Start development server
 npm run build     # Build for production
 npm run preview   # Preview production build
-npm run resume    # Rebuild the résumé PDF from resume/resume.tex (needs pdflatex) into public/
+npm run resume    # Rebuild both résumé PDFs from resume/*.tex (needs pdflatex) into public/
 ```
 
 ## Architecture
@@ -34,7 +34,7 @@ The project follows a component-based architecture with all customization centra
 - **Sections** (`src/sections.ts`): Section order; `getSections(lang)` drives nav, footer and the `01.`, `02.` numbering
 - **Icons** (`src/icons.ts`): Inlined Tabler icon paths, rendered by `Icon.astro`
 - **Assets** (`src/assets/`): Photos imported by the config and optimized by `astro:assets`; `public/` holds the résumé PDF, OG image and favicons
-- **Résumé** (`resume/resume.tex`): LaTeX source of the PDF in `public/`; keep its content in sync with `src/config.ts` and rebuild with `npm run resume`
+- **Résumé** (`resume/`): LaTeX sources of the PDFs in `public/` — `resume.tex` (English) and `curriculo.tex` (Português) share `preamble.tex`; keep their content in sync with `src/config.ts` and rebuild with `npm run resume`
 
 ### Key Architectural Decisions
 
@@ -67,7 +67,7 @@ When modifying components:
 
 `src/config.ts` defines a typed, bilingual config (read it through `getConfig(lang)`) with these sections:
 - Basic info: name, fullName, title, roles (hero typewriter), intro, description, location, availability, accentColor, careerStartYear
-- Media: profileImage, aboutImage (imported from `src/assets/`), resume (path in `public/`)
+- Media: profileImage, aboutImage (imported from `src/assets/`), resume (per-language path in `public/`)
 - Social links: email, linkedin, github, twitter (all optional)
 - aboutMe: string[] (paragraphs)
 - skills: array of {category, icon, items}

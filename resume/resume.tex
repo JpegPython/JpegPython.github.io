@@ -1,25 +1,9 @@
-% Résumé — João Pedro Mateus Souza
-% Build: cd resume && pdflatex -interaction=nonstopmode resume.tex
-% Output is copied to public/Joao_Pedro_Mateus_Souza_Resume.pdf (linked from the site).
-% Single column, real text, no tables or images, so ATS parsers read it in order.
+% Résumé (English) — João Pedro Mateus Souza
+% Build both versions with `npm run resume` (copies the PDFs into public/).
+% Layout lives in preamble.tex; keep content in sync with curriculo.tex and src/config.ts.
 
 \documentclass[10pt,a4paper]{article}
-
-% ---------- Page & fonts ----------
-\usepackage[a4paper,top=1.4cm,bottom=1.4cm,left=1.7cm,right=1.7cm]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[scaled]{helvet}
-\renewcommand{\familydefault}{\sfdefault}
-\usepackage[protrusion=true,expansion=true]{microtype}
-\usepackage{xcolor}
-\usepackage{titlesec}
-\usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-
-\definecolor{accent}{HTML}{1D4ED8}
-\definecolor{muted}{HTML}{52525B}
-\definecolor{rule}{HTML}{D4D4D8}
+\input{preamble}
 
 \hypersetup{
   pdftitle={João Pedro Mateus Souza — Résumé},
@@ -27,44 +11,6 @@
   pdfsubject={Software Engineer · Data \& AI · Machine Learning},
   pdfkeywords={Software Engineer, Python, Django, React, Data, Machine Learning, LLM, AI}
 }
-
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\linespread{1.08}
-\raggedright
-
-% ---------- Section style ----------
-\titleformat{\section}
-  {\color{accent}\normalsize\bfseries}
-  {}{0pt}{\MakeUppercase}
-  [{\color{rule}\titlerule[0.6pt]}]
-\titlespacing*{\section}{0pt}{11pt}{6pt}
-
-\setlist[itemize]{
-  leftmargin=1.1em, labelsep=0.5em, itemsep=1.6pt, topsep=3pt, parsep=0pt, partopsep=0pt,
-  label={\color{accent}\textbullet}
-}
-
-% ---------- Helpers ----------
-% \entry{Title}{Organization}{Dates}{Location}
-\newcommand{\entry}[4]{%
-  \par\needspace{4\baselineskip}%
-  {\bfseries #1}\ifx\relax#2\relax\else\ \textcolor{muted}{|}\ {\color{accent}#2}\fi
-  \hfill{\small\color{muted}#3}\par
-  \ifx\relax#4\relax\else{\small\color{muted}#4}\par\fi
-}
-% \stack{Python · Django · ...}
-\newcommand{\stack}[1]{{\small\itshape\color{muted}#1}\par}
-% Inline separator: even spacing, and a line may break after it but never before it
-\newcommand{\sep}{\unskip\nobreak\hspace{0.5em}\textcolor{muted}{\textperiodcentered}\hspace{0.5em}\ignorespaces}
-\newcommand{\skillrow}[2]{{\bfseries #1:}\ #2\par\vspace{2pt}}
-
-% Keep an entry's heading with its first lines (minimal \needspace, no extra package)
-\makeatletter
-\newcommand{\needspace}[1]{\begingroup\setlength{\dimen@}{#1}%
-  \vskip\z@\@plus\dimen@\penalty -100\vskip\z@\@plus -\dimen@\endgroup}
-\makeatother
 
 \begin{document}
 
